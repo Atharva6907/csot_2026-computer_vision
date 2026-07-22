@@ -1,6 +1,6 @@
 # CSoT'26 Computer Vision Track — IIT Delhi CAIC Summer of Tech 2026
 
-Weekly progression through computer vision fundamentals to a final multi-object tracking pipeline for dense crowd detection, built as part of DevClub IIT Delhi's CSoT'26.
+Weekly progression through computer vision fundamentals to a final multi-object tracking pipeline for dense crowd detection, built as part of CAIC IIT Delhi's CSoT'26.
 
 ## Week-by-Week Progress
 
